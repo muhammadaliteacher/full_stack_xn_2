@@ -1,0 +1,14 @@
+[
+    {
+        "id": "8c425d51-d1b8-4af4-8799-621f19a96dc9",
+        "title": "Pul psixologiyasi",
+        "price": 40,
+        "inStock": 5
+    },
+    {
+        "id": "c5cb17ea-6e76-449a-93f3-27b3bcb1563c",
+        "title": "Atom odatlar",
+        "price": 10,
+        "inStock": 5
+    }
+]
